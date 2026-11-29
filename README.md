@@ -1,4 +1,4 @@
-# HLDS (Half-Life Dedicated Server)
+# ![alt-текст](https://user-images.githubusercontent.com/5860435/111066129-040e5e00-84f0-11eb-9e1f-7a7e8611da2b.png) HLDS (Half-Life Dedicated Server)
 Последняя сборка **Half-Life Dedicated Server (HLDS)** с поддержкой **ReHLDS**. Репозиторий создан для быстрого скачивания файлов по прямым ссылкам без использования SteamCMD.
 
 
