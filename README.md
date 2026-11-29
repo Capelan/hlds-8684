@@ -17,3 +17,7 @@
 ## Скачать
 * [Linux](https://github.com/Capelan/hlds-8684/releases/download/8684/hlds-8684-linux.tar.gz)
 * [Windows](https://github.com/Capelan/hlds-8684/releases/download/8684/hlds-8684-windows.zip)
+
+
+
+![GitHub release (by tag)](https://img.shields.io/github/downloads/Capelan/hlds-8684/latest/total) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://www.gnu.org/licenses/gpl-3.0)
